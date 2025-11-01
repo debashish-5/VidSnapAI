@@ -1,0 +1,10 @@
+file 'DSC_9141.jpg'
+duration 1
+file '12.png'
+duration 1
+file '12.png'
+duration 1
+file '12.png'
+duration 1
+file '12.png'
+duration 1
